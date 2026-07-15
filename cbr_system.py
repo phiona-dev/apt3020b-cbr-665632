@@ -239,3 +239,16 @@ def retain_new_case(new_case, final_solution):
     print("New case retained successfully.")
     print(f"Total number of cases: {len(case_base)}")
     print("-" * 50 + "\n")
+    
+
+def run_test():
+    print(f"\n-----------Running Test Case-------------")
+    
+    new_case = get_new_case()
+    
+    best_case, score, percentage = retrieve_best_case(new_case)
+    final_solution = reuse_and_revise_solution(best_case)
+    retain_new_case(new_case, final_solution)
+    
+print("Welcome to the YourShamba-YourPride SmartCBR Advisor.")
+run_test()
