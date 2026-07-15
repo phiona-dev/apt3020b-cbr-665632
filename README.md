@@ -1,17 +1,17 @@
-# ShambaCare SmartCBR Advisor
+# YourShamba-YourPride SmartCBR Advisor
 
 ## Student Details
 
 - **Name:** Phiona Beatrice Ndemaru
-- **Student ID:** [Insert Your Student ID Here]
+- **Student ID:** 665632
 - **Course:** APT 3020B – Knowledge-Based Systems
 - **Selected Scenario:** Scenario 4: Crop Disease Support
 
 ## Project Description
 
-ShambaCare SmartCBR Advisor is a customized Case-Based Reasoning (CBR) desktop intelligence engine built to diagnose common crop issues and recommend precise agricultural actions. In smallholder and medium-scale farming environments, rapid diagnosis of crop stress (whether biotic like pests/fungi or abiotic like structural drought) is vital to preventing sudden yield loss.
+YourShamba-YourPride SmartCBR Advisor is a customized Case-Based Reasoning (CBR) desktop intelligence engine built to diagnose common crop issues and recommend precise agricultural actions. In smallholder and medium-scale farming environments, rapid diagnosis of crop stress (whether biotic like pests/fungi or abiotic like structural drought) is vital to preventing sudden yield loss.
 
-This system maps user-submitted diagnostic observations against a verified local knowledge base of eight historical cases. By evaluating physical symptoms alongside situational parameters, ShambaCare provides actionable recommendations such as irrigation adjustments, organic spraying techniques, or referrals to agricultural extension officers to help farmers manage crop health effectively.
+This system maps user-submitted diagnostic observations against a verified local knowledge base of eight historical cases. By evaluating physical symptoms alongside situational parameters, YourShamba-YourPride provides actionable recommendations such as irrigation adjustments, organic spraying techniques, or referrals to agricultural extension officers to help farmers manage crop health effectively.
 
 ## Case-Based Reasoning Cycle
 
@@ -62,11 +62,11 @@ The system uses a weighted scoring framework with a maximum score of **11.0**.
 ## How to Run the Project
 
 1. Install Python 3.x.
-2. Download the project file (`shambacare_cbr.py`) or open the Jupyter Notebook.
+2. Download the project file (`cbr_system.py`) or open the Jupyter Notebook.
 3. Open a terminal in the project folder and run:
 
 ```bash
-python shambacare_cbr.py
+python cbr_system.py
 ```
 
 4. Follow the prompts and enter the requested crop information.
